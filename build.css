@@ -1,0 +1,76 @@
+body{font-family: sans-serif;}
+
+.about{margin: 50px 0;}
+.about #abt{position: relative;width: 100%;height: 80vh;}
+.about #abt1{position: absolute;top: 10%;height: 60vh;width: 40%;}
+.about h2{font-weight: bold;color: white;position: absolute;top: 20%;right: 5%;
+font-size: 52px;text-align: center;}
+
+.about1{margin: 100px;}
+.about1 h2{font-size: 42px;}
+.about1 p{margin: 40px;font-size: 24px;}
+.about1 img{margin-left: 300px;border-radius: 10px;}
+.about2{margin: 100px;}
+.about2 h2{font-size: 48px;}
+.about2 p{font-size: 24px;}
+.about3{margin: 100px;}
+.about3 h1{text-align: center;font-size: 42px;}
+.about3 h3{text-align: center;font-size: 36px;}
+.about3 p{font-size: 32px;background-color: darkblue;color: white;padding: 30px;border-radius: 10px;}
+
+#cnt-img{margin: 100px 0;}
+.contact{display: grid;grid-template-columns: 3fr 1fr;margin: 50px;gap: 30px;}
+.cnt1{border: 2px solid lightgray;border-radius: 10px;padding: 50px;font-size: 24px;}
+.cnt1 h2{font-size: 38px;}
+.cnt1 input{padding: 20px;width: 80%;border-radius: 10px;border: 1px solid lightgray;}
+.cnt1 textarea{width: 80%;height: 20vh;}
+.cnt1 button{text-align: center;padding: 10px 20px;margin-left: 300px;background-color: blue;color: white;border-radius: 10px;}
+.cnt2{border: 2px solid lightgray;border-radius: 10px;padding: 50px;font-size: 24px;}
+.cnt2 p{padding: 0 30px;}
+.cnt2 h3{font-size: 28px;}
+.fa-linkedin{color: blue;font-size: 32px;padding: 10px;}
+.fa-instagram{color: blueviolet;font-size: 32px;padding: 10px;}
+.fa-facebook{color: darkblue;font-size: 32px;padding: 10px;}
+.fa-youtube{color: red;font-size: 32px;padding: 10px;}
+
+.career{text-align: center;}
+.career h1{font-size: 54px;}
+.career p{font-size: 24px;}
+.career1{display: grid;grid-template-columns: 1fr 1fr;gap: 20px;}
+.car{border: 1px solid black;padding: 20px;border-radius: 10px;margin: 0 100px;}
+.bi-person-circle{font-size: 64px;}
+.car button{padding: 10px 40px;background-color: darkblue;color: white;border-radius: 10px;font-size: 24px;}
+.career2{display: grid;grid-template-columns: 1fr 1fr 1fr;gap: 20px;margin: 100px;}
+.career2 img{border-radius: 10px;height: 100vh;}
+.car1{margin-top: 300px;}
+.car1 h1{text-align: center;font-size: 48px;}
+.car1 p{font-size: 24px;}
+
+#prj{margin: 100px 0;}
+.project{display: grid;grid-template-columns: 1fr 1fr;gap: 20px;margin: 100px;}
+.prj{text-align: center;}
+.prj img{height: 80vh;width: 100%;}
+
+.resident{margin: 100px;border: 1px solid lightgray;padding: 20px;border-radius: 10px;}
+.resident p{font-size: 24px;}
+
+.home{margin: 30px;}
+.home1{text-align: center;}
+.home1 h1{text-align: center;font-weight: bolder;}
+.home1 p{text-align: center;font-size: 24px;}
+.home1 button{padding: 20px 40px;font-size: 24px;background-color: #05496B;color: white;border: none;border-radius: 10px;}
+
+.test{text-align: center;margin: 50px;}
+
+.login{display: grid;grid-template-columns: 1fr 1fr;margin: 100px;}
+.login h1{text-align: center;font-size: 50px;}
+.login input{width: 80%;padding: 20px;border-radius: 10px;}
+.login label{font-size: 24px;}
+.login p{font-size: 24px;}
+.login button{padding: 10px 40px;background-color: darkblue;color: white;border: none;border-radius: 25px;font-size: 24px;margin-left: 200px;}
+
+.head{display: grid;grid-template-columns: 1fr 3fr 1fr;background-color: #05496B;}
+.head nav a{color: white;background-color: #05496B;}
+.head nav a{text-decoration: none;padding: 3rem 3rem;font-size: 24px;}
+.head nav ul{padding-top: 20px;}
+.head nav:hover{cursor: pointer;}
